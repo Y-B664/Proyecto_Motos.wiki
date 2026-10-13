@@ -1,4 +1,3 @@
-Welcome to the ProyectoMotos wiki!
 ## Proyecto Motos
 Este proyecto es un aplicación para gestionar un parqueadero con 23 plazas.
 ### Componentes Técnicos
